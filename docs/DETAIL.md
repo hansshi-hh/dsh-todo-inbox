@@ -20,7 +20,7 @@ DOM 结构与交互逻辑不变；新增主题只需在 `THEMES` 里加一项 + 
 文字颜色统一走 `--ibx-ink / --ibx-ink2 / --ibx-ink3`（缺省值已过 WCAG AA），
 主题只要覆盖 `--ibx-strong / --ibx-body / --ibx-faint` 就整体跟着变。
 
-数据目录默认 `%DSH_HOME%\inbox`（DSH_HOME 默认 `~/.dsh`）；本机若已存在 `D:\DSH\inbox` 会继续沿用，`DSH_INBOX_DIR` 可覆盖。
+数据目录默认 `%DSH_HOME%\inbox`（DSH_HOME 默认 `~/.dsh`）；旧版默认位置 `D:\DSH\inbox` 还在会继续沿用，`DSH_INBOX_DIR` 可覆盖。
 
 ## 界面
 

@@ -2,7 +2,7 @@
 node_modules/
 *.bak.json
 inbox.v1.bak.json
-cooper-export-raw.json
+*-export-raw.json
 .tmp/
 
 # 个人工作记录（不发布）

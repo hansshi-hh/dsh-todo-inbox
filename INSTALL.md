@@ -22,7 +22,7 @@ dsh plugin add dsh-todo-inbox
 
 - 换位置：设环境变量 `DSH_INBOX_DIR`。
 - 卸载插件**不会**删数据，要清空自己删目录。
-- 本机若已存在 `D:\DSH\inbox`（作者原路径），插件会沿用，不会迁移。
+- 旧版默认位置 `D:\DSH\inbox` 还在的话会继续沿用；新装则落在 `%DSH_HOME%\inbox`。两边都不做自动迁移。
 
 ## 双击的手感
 

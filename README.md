@@ -42,8 +42,8 @@ plugin_manager → install_bundle → file:<path to this directory> → restart 
 
 - `DSH_INBOX_DIR` moves the whole data directory elsewhere.
 - Uninstalling the plugin **does not** delete data.
-- If `D:\DSH\inbox` already exists on the machine (the author's original location), it is used instead —
-  existing data is never migrated automatically.
+- Legacy default location `D:\DSH\inbox` is still honored when it exists, so an older install keeps its data;
+  new installs get `%DSH_HOME%/inbox`. Nothing is migrated automatically.
 
 ## Config (`config.json`, all optional)
 
