@@ -1,0 +1,6 @@
+# 收集箱 · dsh-todo-inbox
+# Host 行：同源 API（/dsh-todo-inbox/api/*）+ 本地文件 + 借用宿主模型服务识图
+# Client 行：左侧栏入口（sidebar.panellist）与主面板（main key = dsh-todo-inbox）
+- insert:
+    - id: dsh-todo-inbox
+      name: dsh-todo-inbox

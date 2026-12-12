@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Inbox">
+  <defs>
+    <linearGradient id="ibx" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f86d6"/>
+      <stop offset="1" stop-color="#1b5fa6"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#ibx)"/>
+  <path d="M16 20h32l4 14v10a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6V34z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M12 34h12l3 6h10l3-6h12" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="46" cy="18" r="6" fill="#7fe0b0"/>
+  <path d="M43 18h6M46 15v6" stroke="#0d4a31" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,16 @@
+# 忽略本机数据与临时产物
+node_modules/
+*.bak.json
+inbox.v1.bak.json
+cooper-export-raw.json
+.tmp/
+
+# 个人工作记录（不发布）
+docs/BACKLOG.md
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

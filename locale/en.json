@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Todo inbox",
+    "description": "Local todos and ideas with active / archived / closed / idea tabs, per-card timeline, attachments and LLM image recognition. Double-click a card to complete it (seal + confetti); double-click again in the archive to reopen it."
+  }
+}
