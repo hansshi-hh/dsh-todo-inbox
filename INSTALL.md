@@ -10,7 +10,7 @@
 也可以走 CLI：
 
 ```bash
-dsh plugin add dsh-todo-inbox
+dsh plugin add github:hansshi-hh/dsh-todo-inbox
 ```
 
 ## 数据放在哪

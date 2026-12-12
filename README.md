@@ -23,7 +23,7 @@ tasks, ideas, attachments and screenshots in one place.
 ## Install
 
 ```bash
-dsh plugin add dsh-todo-inbox
+dsh plugin add github:hansshi-hh/dsh-todo-inbox
 ```
 
 Or, from a checkout:
