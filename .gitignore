@@ -5,8 +5,9 @@ inbox.v1.bak.json
 *-export-raw.json
 .tmp/
 
-# 个人工作记录（不发布）
+# 个人工作记录与运维手册（不发布）
 docs/BACKLOG.md
+docs/发布手册.md
 
 # 系统 / 编辑器
 .DS_Store
